@@ -5,8 +5,8 @@
   "type": "module",
   "description": "Query OK.",
   "main": "index.js",
-  "engine": {
-    "node": "~22.19.0"
+  "engines": {
+    "node": "~24.23.0"
   },
   "scripts": {
     "eslint": "eslint .",
