@@ -32,7 +32,7 @@
     "eslint": "^10.17.0",
     "markdownlint-cli2": "^0.25.0",
     "sass": "^1.108.2",
-    "sass-loader": "^17.1.1",
+    "sass-loader": "^17.2.0",
     "stylelint": "^18.3.0",
     "stylelint-config-standard": "^41.1.0",
     "stylelint-config-standard-scss": "^18.0.0",
@@ -40,7 +40,7 @@
     "textlint-filter-rule-comments": "^1.3.0",
     "textlint-rule-preset-japanese": "^10.1.0",
     "textlint-rule-preset-jtf-style": "^3.1.0",
-    "webpack": "^5.113.0",
+    "webpack": "^5.114.5",
     "webpack-cli": "^7.3.1",
     "webpack-merge": "^6.0.1"
   },
